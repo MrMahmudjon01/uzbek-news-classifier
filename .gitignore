@@ -1,0 +1,7 @@
+baza/
+logs/
+qa/
+data/dataset.npz
+__pycache__/
+*.pyc
+.venv/

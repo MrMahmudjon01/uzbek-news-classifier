@@ -1,0 +1,41 @@
+{
+  "labels": [
+    "sport",
+    "siyosat",
+    "iqtisod",
+    "texnologiya",
+    "madaniyat",
+    "jahon",
+    "salomatlik",
+    "avto",
+    "jamiyat",
+    "talim"
+  ],
+  "max_len": 400,
+  "vocab_size": 60000,
+  "sizes": {
+    "train": 54942,
+    "val": 6868,
+    "test": 6868
+  },
+  "class_counts_train": {
+    "sport": 7917,
+    "siyosat": 5547,
+    "iqtisod": 4878,
+    "texnologiya": 4557,
+    "madaniyat": 5586,
+    "jahon": 9294,
+    "salomatlik": 3157,
+    "avto": 4390,
+    "jamiyat": 6982,
+    "talim": 2634
+  },
+  "words_per_article": {
+    "median": 174,
+    "p75": 279,
+    "p90": 450
+  },
+  "share_fit_max_len": 0.877384315210111,
+  "test_unk_rate": 0.0463,
+  "label_column": "COALESCE(label_checked, label)"
+}
